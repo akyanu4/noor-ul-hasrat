@@ -1,0 +1,28 @@
+NAF PART 5: NEW PICTURES (Gemini, one portrait 9:16 single image per chat)
+Save each as clips/<CODE>.png (this folder). A library stand-in already sits at that name; saving over it replaces it.
+RULES: no women; no writing, signs, numbers, cards with letters; no oil lamps or flames on floors or ledges; no figure, face
+or horns in any smoke; nobody's face is a shaykh's.
+
+STYLE (end of every prompt) = "photorealistic, cinematic, old Hyderabad, warm golden light and soft haze, rich detail, vertical 9:16 portrait, one single image (not a grid, no panels), no text, no letters, no calligraphy, no signs, no logos"
+
+N5S2-06 (gambling)
+A dim back room: a young South Asian man in a grey waistcoat leans over a low table with a few plain wooden dice and scattered coins, tense, sweating, shapeless thin dark grey smoke curling over his shoulders (no faces in it). + STYLE
+
+N5S2-07 (drunkard; no bottle labels)
+An unshaven man slumped on a stone step at night beside a plain dark glass bottle and a tumbler, head hanging, thin dark grey smoke drifting around him (shapeless, no faces). + STYLE
+
+N5S3-04 (comfort: bed sheets, soft life)
+A cosy bedroom, a freshly made bed with thick soft white sheets and cushions, warm morning light through a window; on the quiet street outside a new plain white car. No people. + STYLE
+
+N5S3-06 (shoes)
+Close-up of a pair of fine new leather shoes beside plain worn sandals on a stone step, soft warm light. No people, no brand marks. + STYLE
+
+N5S4-04 (the bugle)
+Close-up of a brass bugle held by a police bugler in a plain khaki uniform, seen from the side and below, face out of frame; blurred horses in a dusty parade ground behind. + STYLE
+
+N5S4-05 (Malakpet police lines)
+A dusty old-Hyderabad police parade ground at dawn, a row of mounted police horses with riders in khaki seen from behind, a low old colonial barracks, golden haze. No signs. + STYLE
+
+N5S4-06 (horse lifting its foot at the bugle)
+A dark bay horse standing calm on a dusty ground, one front hoof raised, its trainer in white kurta beside it holding the rope loosely, sunset, side view. + STYLE
+(Stand-in until made: NA2-05 for S4-06, NA2-03 crop for S4-04, AN1-02 street for S4-05.)
