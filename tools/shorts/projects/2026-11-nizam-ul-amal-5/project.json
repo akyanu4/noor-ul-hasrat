@@ -1,67 +1,69 @@
 {
- "title": "Nizam-ul-Amal-e-Fuqara, part 5 (NAF005.mp3)",
- "source": "Google Drive folder 'Nizam Ul Amal E Fuqra': NAF005.mp3",
- "audio": "audio/NAF005.mp3",
- "music": "music/nasheed.mp3",
- "youtube": {
-  "channel_id": "UCn5J7zggR3cV4sCYlEjgZJA",
-  "published": {
-   "NAF5_Short1_The_Devil_Outside_The_Nafs_Inside": "2d5ftauWkDA",
-   "NAF5_Short2_The_Devils_Khatra": "n3hqCY_qQDU",
-   "NAF5_Short4_The_Nafs_Is_Like_a_Horse": "-7d-8RiAYBw",
-   "NAF5_Short5_The_Angels_Khatra": "XshLZYH8bjU"
+  "title": "Nizam-ul-Amal-e-Fuqara, part 5 (NAF005.mp3)",
+  "source": "Google Drive folder 'Nizam Ul Amal E Fuqra': NAF005.mp3",
+  "audio": "audio/NAF005.mp3",
+  "music": "music/nasheed.mp3",
+  "youtube": {
+    "channel_id": "UCn5J7zggR3cV4sCYlEjgZJA",
+    "published": {
+      "NAF5_Short1_The_Devil_Outside_The_Nafs_Inside": "2d5ftauWkDA",
+      "NAF5_Short2_The_Devils_Khatra": "n3hqCY_qQDU",
+      "NAF5_Short4_The_Nafs_Is_Like_a_Horse": "-7d-8RiAYBw",
+      "NAF5_Short5_The_Angels_Khatra": "XshLZYH8bjU"
+    },
+    "drafts": {
+      "NAF5_Short3_The_Nafs_Wants_Comfort": "YTraBXBHWE8",
+      "NAF5_Short6_The_Khatra_of_Rahmani": "_8XkXO8H2fs",
+      "NAF5_Short7_Four_Khatras_in_One_Minute": "yK3ySBXBBdk"
+    },
+    "drafts_note": "Short3 uploaded by the user 2026-12-05, details filled in Studio and saved as Private (not published). Move to 'published' once the user makes it public. Shorts 1, 2, 4, 5 were made public by the user on 2026-12-05."
   },
-  "drafts": {
-   "NAF5_Short3_The_Nafs_Wants_Comfort": "YTraBXBHWE8"
-  },
-  "drafts_note": "Short3 uploaded by the user 2026-12-05, details filled in Studio and saved as Private (not published). Move to 'published' once the user makes it public. Shorts 1, 2, 4, 5 were made public by the user on 2026-12-05."
- },
- "photo_crop": [
-  255,
-  120,
-  895,
-  933
- ],
- "photo_grade": false,
- "credits": [
-  [
-   "With thanks to Nayeem Pasha",
-   38
+  "photo_crop": [
+    255,
+    120,
+    895,
+    933
   ],
-  [
-   "grandson of Hazrat Azam Pasha R.A., for his support and ijazah",
-   32
+  "photo_grade": false,
+  "credits": [
+    [
+      "With thanks to Nayeem Pasha",
+      38
+    ],
+    [
+      "grandson of Hazrat Azam Pasha R.A., for his support and ijazah",
+      32
+    ],
+    [
+      "and to Alhaj Rasheed Khan (Ayub)",
+      38
+    ],
+    [
+      "mureed and khalifa of Hazrat Azam Pasha R.A.",
+      32
+    ],
+    [
+      "for preserving and sharing the dars recordings",
+      32
+    ],
+    [
+      "Transcribed, edited and visualised by Amjad Khan",
+      38
+    ],
+    [
+      "mureed of Hazrat Azam Pasha R.A.",
+      32
+    ],
+    [
+      "Silsila Qadri · Chishti · Naqshbandi",
+      34
+    ]
   ],
-  [
-   "and to Alhaj Rasheed Khan (Ayub)",
-   38
+  "producer": "Produced by GiraffeTech",
+  "full_subtitle": "Nizam-ul-Amal-e-Fuqara · part 5",
+  "watermark": [
+    "YouTube  @iqra-letslearn7278  ·  SUBSCRIBE",
+    "Noor-ul-Hasrat app  ·  noor-ul-hasrat.vercel.app"
   ],
-  [
-   "mureed and khalifa of Hazrat Azam Pasha R.A.",
-   32
-  ],
-  [
-   "for preserving and sharing the dars recordings",
-   32
-  ],
-  [
-   "Transcribed, edited and visualised by Amjad Khan",
-   38
-  ],
-  [
-   "mureed of Hazrat Azam Pasha R.A.",
-   32
-  ],
-  [
-   "Silsila Qadri · Chishti · Naqshbandi",
-   34
-  ]
- ],
- "producer": "Produced by GiraffeTech",
- "full_subtitle": "Nizam-ul-Amal-e-Fuqara · part 5",
- "watermark": [
-  "YouTube  @iqra-letslearn7278  ·  SUBSCRIBE",
-  "Noor-ul-Hasrat app  ·  noor-ul-hasrat.vercel.app"
- ],
- "bayah_shorts": []
+  "bayah_shorts": []
 }
