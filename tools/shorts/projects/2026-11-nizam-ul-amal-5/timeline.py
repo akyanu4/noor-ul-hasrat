@@ -51,4 +51,23 @@ SHORTS = {
         ("voice", 561.00, 564.70, "clip:N5S5-05"),
         ("voice", 584.30, 586.20, "clip:N5S5-06"),
         ("endcard", 5.5)]),
+    "NAF5_Short6_The_Khatra_of_Rahmani": ("THE KHATRA OF RAHMANI", [
+        ("voice", 620.40, 626.60, "clip:N5S6-01"),
+        ("voice", 630.80, 632.90, "clip:N5S6-02"),
+        ("voice", 640.20, 645.70, "clip:N5S6-03"),
+        ("voice", 657.80, 672.50, "clip:N5S6-04"),
+        ("voice", 709.90, 720.00, "clip:N5S6-05"),
+        ("voice", 720.00, 732.30, "clip:N5S6-06"),
+        ("voice", 732.30, 738.20, "clip:N5S6-07"),
+        ("voice", 738.20, 749.30, "clip:N5S6-08"),
+        ("endcard", 5.5)]),
+    "NAF5_Short7_Four_Khatras_in_One_Minute": ("FOUR KHATRAS IN ONE MINUTE", [
+        ("voice", 772.80, 776.20, "clip:N5S7-01"),
+        ("voice", 776.20, 786.30, "clip:N5S7-02"),
+        ("voice", 800.00, 814.00, "clip:N5S7-03"),
+        ("voice", 847.90, 855.00, "clip:N5S7-04"),
+        ("voice", 855.00, 868.70, "clip:N5S7-05"),
+        ("voice", 981.60, 997.50, "clip:N5S7-06"),
+        ("voice", 997.50, 1007.00, "clip:N5S7-07"),
+        ("endcard", 5.5)]),
 }

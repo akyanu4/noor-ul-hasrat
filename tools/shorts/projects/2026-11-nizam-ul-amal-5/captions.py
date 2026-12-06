@@ -68,4 +68,35 @@ CAPTIONS = [
     (552.40, 555.10, "What is the job of the angels? To *prevent evil*."),
     (561.00, 563.90, "He shows *good* to the good, and *evil* to the evil."),
     (584.50, 585.60, "This is the khatra of the *Malak*."),
+    # --- Short 6: the khatra of Rahmani (10:20-12:29; first-half transcript, repeats trimmed to one pass each)
+    # "danger" = khatra, "God" = Allah. UNSURE: 717.4 "satisfied with the nafs" (TurboScribe unclear which nafs is meant), so kept literal.
+    # Dropped: 702-709 (garbled), 749.6-767 ("who is becoming continuously", "words of Allah's court"), all repeated lines.
+    (620.90, 626.50, "The fourth *khatra* is from *Allah*."),
+    (631.00, 632.70, "It is the khatra of *Rahmani*."),
+    (640.60, 645.40, "It makes you *rich* with the knowledge of Allah."),
+    (657.90, 664.40, "You are sitting here. The khatra of Rahmani is *affecting* you and me."),
+    (665.40, 671.80, "Because of the khatra of Rahmani, we are becoming *rich* with the *knowledge of Allah*."),
+    (710.00, 716.80, "Our nafs, the *Nafs-e-Lawwama*, the self-reproaching nafs: what has happened to it now?"),
+    (717.40, 719.30, "We have become *satisfied* with the nafs."),
+    (720.20, 731.20, "Through the attention of the angels, and their help, we became *pious*."),
+    (733.40, 737.40, "We became *righteous*. We became *good*."),
+    (738.30, 745.40, "But now, when the khatra of Rahmani comes, it makes you *rich* with the knowledge of Allah."),
+    (746.30, 749.00, "At that time, you become *satisfied* with the nafs."),
+    # --- Short 7: the four khatras (12:53-16:47; one pass from the first half, not the repeat at 25:10-31:35)
+    # "Malak" = the angel. UNSURE: 776.5-786.1 (TurboScribe: "force him to such an extent that he cannot pay attention").
+    # 981.8-988.7 is a loose translation of "how do we recognise them, and which is Allah's khatra?": kept short.
+    (773.10, 775.80, "How many kinds of *khatra* are there? There are *four* kinds."),
+    (776.50, 781.10, "The *devil's* khatra: his work is to spoil the *belief* in Allah,"),
+    (781.10, 786.10, "to stop him from *remembering* Allah, and to push him so far that he cannot pay *attention* to Allah."),
+    (800.10, 801.80, "The second khatra is of the *nafs*."),
+    (805.40, 814.10, "*Eating*, drinking, walking, wearing clothes, getting married, living in *comfort*: these are the khatras of the nafs."),
+    (848.10, 852.30, "Because of the khatras of the devil and the nafs, *Nafs-e-Ammara*, the commanding nafs, is born."),
+    (855.20, 856.50, "The third khatra is of the *Malak*, the angel."),
+    (857.20, 858.40, "He *stops* evil."),
+    (858.40, 862.20, "He shows *good* to the good, and *evil* to the evil."),
+    (865.80, 868.20, "After this, the nafs becomes *Nafs-e-Lawwama*, the self-reproaching nafs."),
+    (981.80, 988.70, "And the khatra that comes from *Allah*: what is it?"),
+    (989.10, 989.80, "*Rahmani*."),
+    (990.50, 997.00, "If we receive the khatra of Rahmani, we will be *successful*."),
+    (998.20, 1006.70, "Otherwise, the khatra of the devil and the khatra of the nafs, these two *destroy* us."),
 ]

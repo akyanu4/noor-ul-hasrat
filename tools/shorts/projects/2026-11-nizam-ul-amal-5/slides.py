@@ -58,4 +58,25 @@ SLIDES = {
         (561.00, "N5S5-05", "all", {'text': 'نیکی'}),                        # N6S1-04: path of light
         (584.30, "N5S5-06", "all", {'text': 'ملکی خطرہ'}),                   # N6S2-10: rays of light
     ],
+    # ---- NAF5_Short6_The_Khatra_of_Rahmani  "THE KHATRA OF RAHMANI"  (pictures N5S6-nn still to be chosen/made; no Prophet, saint/angel as light)
+    "n5_short6": [
+        (620.40, "N5S6-01", "all", {'text': 'چوتھا خطرہ'}),                  # NEW: light descending from above
+        (630.80, "N5S6-02", "all", {'text': 'رحمانی خطرہ'}),                 # NEW: rays of light on the heart
+        (640.20, "N5S6-03", "all", {'text': 'علمِ الٰہی'}),                  # NEW: book / light of knowledge
+        (657.80, "N5S6-04", "all"),                                          # NEW: the gathering, light falling on them
+        (709.90, "N5S6-05", "all", {'text': 'نفس لوامہ'}),                   # NEW
+        (720.00, "N5S6-06", "all", {'text': 'فرشتے'}),                       # N6S4-05: angel as light, no face
+        (732.30, "N5S6-07", "all", {'text': 'نیک'}),                         # N6S1-04: path of light
+        (738.20, "N5S6-08", "all", {'text': 'نفس مطمئن'}),                   # NEW
+    ],
+    # ---- NAF5_Short7_Four_Khatras_in_One_Minute  "FOUR KHATRAS IN ONE MINUTE"  (pictures still to be chosen/made)
+    "n5_short7": [
+        (772.80, "N5S7-01", "all", {'text': 'چار خطرے'}),                    # N7S5-02: four kinds (as N5S2-01)
+        (776.20, "N5S7-02", "all", {'text': 'شیطانی خطرہ'}),                 # N7S3-08 (as N5S2-02)
+        (800.00, "N5S7-03", "all", {'text': 'نفس کا خطرہ'}),                 # N6S1-03 (as N5S3-02)
+        (847.90, "N5S7-04", "all", {'text': 'نفس امارہ'}),                   # N7S3-08 (as N5S5-01)
+        (855.00, "N5S7-05", "all", {'text': 'ملکی خطرہ'}),                   # N8S1-02 (as N5S5-03)
+        (981.60, "N5S7-06", "all", {'text': 'رحمانی خطرہ'}),                 # NEW (as N5S6-02)
+        (997.50, "N5S7-07", "all"),                                          # N8S4-01: rope of light parts the smoke
+    ],
 }
