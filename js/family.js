@@ -524,7 +524,9 @@
     { title: 'Nizam-ul-Amal-e-Fuqra, Part 3', match: 'nizam.*part\\s*3',
       shorts: ['oWZt1YfJ3io', 'Vz_I-E521r8', 'le1EA7cNRAA', 'EIcNQnQ_TkQ', 'KCmXwBTioD4'] },
     { title: 'Nizam-ul-Amal-e-Fuqra, Part 4', match: 'nizam.*part\\s*4',
-      shorts: ['mwPT8CFRfR0', 'Imuwo7g6UzE', '7CIgqlzMN1E', 'B-NjNa3UUJ4'] }
+      shorts: ['mwPT8CFRfR0', 'Imuwo7g6UzE', '7CIgqlzMN1E', 'B-NjNa3UUJ4'] },
+    { title: 'Nizam-ul-Amal-e-Fuqra, Part 5', match: 'nizam.*part\\s*5(?!\\d)',
+      shorts: ['2d5ftauWkDA', 'n3hqCY_qQDU', 'YTraBXBHWE8', '-7d-8RiAYBw', 'XshLZYH8bjU', '_8XkXO8H2fs', 'yK3ySBXBBdk'] }
   ]);
   FULLDARS.forEach(function (f) { (f.shorts || []).slice().forEach(function (id) { if (WATERMARKED[id]) f.shorts.push(WATERMARKED[id]); }); });
   function fullFor(id) { return FULLDARS.filter(function (f) { return (f.shorts || []).indexOf(id) >= 0; })[0] || null; }
