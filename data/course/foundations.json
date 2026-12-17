@@ -65,6 +65,677 @@
    ],
    "reflect": "In your own words: what is tasawwuf, and what does it ask of you?",
    "ru_reflect": "Apne alfaaz mein likhiye: tasawwuf kya hai, aur yeh aap se kya chahta hai?"
+  },
+  {
+   "id": "f2",
+   "title": "The purpose of the path",
+   "ru_title": "Raaste ka maqsad",
+   "article": "purpose-of-the-path",
+   "video": {
+    "v": "mwPT8CFRfR0",
+    "t": 0,
+    "title": "Sabr, Tasleem, Raza (Nizam-ul-Amal, part 4)",
+    "ru_title": "Sabr, Tasleem, Raza (Nizam-ul-Amal, hissa 4)"
+   },
+   "questions": [
+    {
+     "q": "Hazrat says all the murshids have the same goal. What is it?",
+     "ru_q": "Hazrat farmate hain ke sab murshidon ka maqsad ek hai. Woh kya hai?",
+     "options": [
+      "To keep the murid pure, and on the way of the Prophet ص",
+      "To give the murid worldly success",
+      "To make the murid famous"
+     ],
+     "ru_options": [
+      "Murid ko paak rakhna, aur Nabi ص ke raaste par rakhna",
+      "Murid ko dunyawi kamyaabi dena",
+      "Murid ko mashhoor karna"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In the order Hazrat names for the murid, which station comes first?",
+     "ru_q": "Hazrat ne murid ke liye jo tarteeb batai, us mein pehla maqam kaun sa hai?",
+     "options": [
+      "Taqwa",
+      "Fana",
+      "Baqa"
+     ],
+     "ru_options": [
+      "Taqwa",
+      "Fana",
+      "Baqa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Hazrat say about the exam of this path?",
+     "ru_q": "Is raaste ke imtihaan ke baare mein Hazrat kya farmate hain?",
+     "options": [
+      "It ends once you pass it",
+      "As long as you are alive, the exam goes on",
+      "There is no exam for a murid"
+     ],
+     "ru_options": [
+      "Ek baar paas hone ke baad khatam ho jaata hai",
+      "Jab tak zindagi hai, imtihaan jaari hai",
+      "Murid ka koi imtihaan nahin hota"
+     ],
+     "answer": 1
+    }
+   ],
+   "reflect": "Which of these stations feels furthest from you right now, and why?",
+   "ru_reflect": "In maqaamaat mein se kaun sa is waqt aap se sab se door mehsoos hota hai, aur kyun?"
+  },
+  {
+   "id": "f3",
+   "title": "The scale, Islam and Iman",
+   "ru_title": "Mizaan, Islam aur Iman",
+   "article": "the-scale-islam-and-iman",
+   "video": {
+    "v": "NSWYCYR-Tlo",
+    "t": 0,
+    "title": "Deeds on the Scale on the Day of Hashr",
+    "ru_title": "Hashr ke din a‘maal mizaan par"
+   },
+   "questions": [
+    {
+     "q": "On the Day of Hashr, which deeds does Hazrat say are placed on the scale first?",
+     "ru_q": "Hashr ke din Hazrat ke mutabiq sab se pehle kaun se a‘maal mizaan par rakhe jaate hain?",
+     "options": [
+      "The fard prayers",
+      "The nafl prayers",
+      "Charity alone"
+     ],
+     "ru_options": [
+      "Farz namazein",
+      "Nafl namazein",
+      "Sirf sadaqa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "‘You will be with the one you love.’ Whose words are these?",
+     "ru_q": "‘Aadmi usi ke saath hoga jis se woh muhabbat karta hai.’ Yeh alfaaz kis ke hain?",
+     "options": [
+      "The Prophet ص",
+      "A later scholar",
+      "A poet"
+     ],
+     "ru_options": [
+      "Nabi ص ke",
+      "Baad ke kisi aalim ke",
+      "Kisi shayar ke"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does Hazrat distinguish Islam from Iman?",
+     "ru_q": "Hazrat Islam aur Iman mein kya farq batate hain?",
+     "options": [
+      "They are the same thing",
+      "Islam is related to Allah, and faith to the Prophet ص",
+      "Iman is only for scholars"
+     ],
+     "ru_options": [
+      "Dono ek hi cheez hain",
+      "Islam ka ta‘alluq Allah se hai, aur iman ka Nabi ص se",
+      "Iman sirf ulama ke liye hai"
+     ],
+     "answer": 1
+    }
+   ],
+   "reflect": "What would it change in your day if you lived as though you will be with the one you love?",
+   "ru_reflect": "Agar aap is yaqeen ke saath jiyein ke aadmi usi ke saath hoga jis se muhabbat karta hai, to aap ke din mein kya badlega?"
+  },
+  {
+   "id": "f4",
+   "title": "What is Bai'at?",
+   "ru_title": "Bai’at kya hai?",
+   "article": "what-is-bayat",
+   "video": {
+    "v": "cbWGnUMd530",
+    "t": 0,
+    "title": "What Is Bai'at? Hand Upon Hand",
+    "ru_title": "Bai’at kya hai? Haath par haath"
+   },
+   "questions": [
+    {
+     "q": "In the book’s words, what is bai’at?",
+     "ru_q": "Kitab ke alfaaz mein bai’at kya hai?",
+     "options": [
+      "A covenant: a pledge taken on something important",
+      "A kind of charity",
+      "A written certificate"
+     ],
+     "ru_options": [
+      "Ek ahd: kisi aham baat par pukhta waada",
+      "Ek qism ka sadaqa",
+      "Ek tehreeri sanad"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was the custom of the Arabs when an agreement was made?",
+     "ru_q": "Arab log jab koi mu‘aahida karte to un ka dastoor kya tha?",
+     "options": [
+      "They struck hand upon hand",
+      "They exchanged gifts",
+      "They wrote it on cloth"
+     ],
+     "ru_options": [
+      "Haath par haath maarte the",
+      "Tohfe ka tabadla karte the",
+      "Kapre par likhte the"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Hazrat reads that the moment one becomes a murid, what comes into being?",
+     "ru_q": "Hazrat parhte hain ke jis waqt aadmi murid banta hai, us waqt kya qaayam hota hai?",
+     "options": [
+      "A connection with the ‘Arsh",
+      "A claim on the shaykh’s property",
+      "An exemption from prayer"
+     ],
+     "ru_options": [
+      "‘Arsh se ek ta‘alluq",
+      "Shaykh ke maal par haq",
+      "Namaz se chhoot"
+     ],
+     "answer": 0
+    }
+   ],
+   "reflect": "What does it mean to you that bai’at is a pledge, and not only a ceremony?",
+   "ru_reflect": "Aap ke nazdeek is ka kya matlab hai ke bai’at ek ahd hai, sirf ek rasm nahin?"
+  },
+  {
+   "id": "f5",
+   "title": "Why a pir or shaykh?",
+   "ru_title": "Pir ya Shaykh kyun?",
+   "article": "why-a-shaykh",
+   "video": {
+    "v": "g8-0WIXYjcM",
+    "t": 0,
+    "title": "The Hand of Allah Is Over Their Hands",
+    "ru_title": "Allah ka haath un ke haathon par hai"
+   },
+   "questions": [
+    {
+     "q": "What does the example of arithmetic show?",
+     "ru_q": "Hisaab ki misaal se kya saabit hota hai?",
+     "options": [
+      "Even the most certain knowledge is learned from teachers",
+      "Arithmetic is harder than tasawwuf",
+      "Teachers are only for children"
+     ],
+     "ru_options": [
+      "Sab se yaqeeni ilm bhi ustaadon se seekha jaata hai",
+      "Hisaab tasawwuf se mushkil hai",
+      "Ustaad sirf bachchon ke liye hote hain"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the book say one should keep a single trusted guide?",
+     "ru_q": "Kitab kyun kehti hai ke ek hi mu‘tamad rehnuma rakhna chahiye?",
+     "options": [
+      "Hearing many different views leaves a person bewildered",
+      "Because other shaykhs are wrong",
+      "To save money"
+     ],
+     "ru_options": [
+      "Mukhtalif logon ki alag raaye sun kar aadmi pareshan ho jaata hai",
+      "Kyunki doosre shuyookh ghalat hain",
+      "Paise bachane ke liye"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In the example of the stone and the pebble, what happens in the company of a perfected one?",
+     "ru_q": "Pathar aur kankar ki misaal mein, kaamil ki sohbat mein kya hota hai?",
+     "options": [
+      "The doubtful and harmful thoughts grow weaker",
+      "Nothing changes",
+      "The seeker loses his own will"
+     ],
+     "ru_options": [
+      "Shak aur nuqsaan wale khayalaat kamzor hote jaate hain",
+      "Kuch nahin badalta",
+      "Salik apni marzi kho deta hai"
+     ],
+     "answer": 0
+    }
+   ],
+   "reflect": "Where in your own life have you seen that company changes a person?",
+   "ru_reflect": "Apni zindagi mein aap ne kahan dekha ke sohbat aadmi ko badal deti hai?"
+  },
+  {
+   "id": "f6",
+   "title": "Conditions and adab of the murid",
+   "ru_title": "Murid ki shartein aur adab",
+   "article": "adab-of-the-murid",
+   "video": {
+    "v": "3githsE0o6Y",
+    "t": 0,
+    "title": "“You Have Become My Teacher”",
+    "ru_title": "“Aap mere ustaad ban gaye”"
+   },
+   "questions": [
+    {
+     "q": "Some elders give a mark of a good murshid. What is it?",
+     "ru_q": "Baaz buzurgon ne achhe murshid ki ek nishaani batai hai. Woh kya hai?",
+     "options": [
+      "In whose company whisperings and idle thoughts stop",
+      "Who has the most murids",
+      "Who speaks the most"
+     ],
+     "ru_options": [
+      "Jis ki sohbat mein waswase aur fuzool khayalaat ruk jaayein",
+      "Jis ke sab se zyada murid hon",
+      "Jo sab se zyada baat kare"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Hazrat say a murid should do after a mistake?",
+     "ru_q": "Ghalti ke baad murid ko kya karna chahiye, Hazrat kya farmate hain?",
+     "options": [
+      "Repent and renew the bai’at; repentance never goes to waste",
+      "Leave the path",
+      "Say nothing and carry on"
+     ],
+     "ru_options": [
+      "Tawbah kare aur bai’at ki tajdeed kare; tawbah kabhi zaaya nahin jaati",
+      "Raasta chhod de",
+      "Khamosh reh kar chalta rahe"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Hazrat say about khilafat?",
+     "ru_q": "Khilafat ke baare mein Hazrat kya farmate hain?",
+     "options": [
+      "It comes from above; a murid should not ask for it",
+      "A murid should request it after a year",
+      "It can be bought"
+     ],
+     "ru_options": [
+      "Woh oopar se aati hai; murid ko maangni nahin chahiye",
+      "Saal baad murid ko maangni chahiye",
+      "Woh kharidi ja sakti hai"
+     ],
+     "answer": 0
+    }
+   ],
+   "reflect": "Which adab in this lesson is hardest for you to keep, and what would help?",
+   "ru_reflect": "Is sabaq ke adaab mein se kaun sa aap ke liye sab se mushkil hai, aur kya cheez madad degi?"
+  },
+  {
+   "id": "f7",
+   "title": "The schedule of deeds: Nizam-ul-Amal-e-Fuqara",
+   "ru_title": "A‘maal ka nizaam: Nizam-ul-Amal-e-Fuqara",
+   "article": "nizam-ul-amal-overview",
+   "video": {
+    "v": "oWZt1YfJ3io",
+    "t": 0,
+    "title": "Taqwa: Eat Less, Sleep Less, Speak Less",
+    "ru_title": "Taqwa: kam khao, kam so, kam bolo"
+   },
+   "questions": [
+    {
+     "q": "How does Hazrat describe the book Nizam-ul-Amal-e-Fuqara?",
+     "ru_q": "Hazrat kitab Nizam-ul-Amal-e-Fuqara ko kaise bayan karte hain?",
+     "options": [
+      "The timetable of those who count themselves poor in the way of Allah",
+      "A book of history",
+      "A book of law only"
+     ],
+     "ru_options": [
+      "Un logon ka nizaam-ul-awqaat jo khud ko Allah ke raaste ka faqir samajhte hain",
+      "Tareekh ki kitab",
+      "Sirf fiqh ki kitab"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "According to the book, what is taqwa?",
+     "ru_q": "Kitab ke mutabiq taqwa kya hai?",
+     "options": [
+      "To eat less, sleep less, speak less, weep over one’s own wrongs and overlook others’ faults",
+      "To fast every day",
+      "To live alone"
+     ],
+     "ru_options": [
+      "Kam khana, kam sona, kam bolna, apne gunahon par rona aur doosron ke uyoob se darguzar karna",
+      "Rozana roza rakhna",
+      "Tanha rehna"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Hazrat say about tawakkul?",
+     "ru_q": "Tawakkul ke baare mein Hazrat kya farmate hain?",
+     "options": [
+      "Rely on Allah for your needs; not working is not tawakkul",
+      "Stop working and wait",
+      "Tawakkul means saving money"
+     ],
+     "ru_options": [
+      "Apni zarooriyat mein Allah par bharosa karo; kaam na karna tawakkul nahin",
+      "Kaam chhod kar intezaar karo",
+      "Tawakkul ka matlab paise jama karna hai"
+     ],
+     "answer": 0
+    }
+   ],
+   "reflect": "Which of these stations will you work on first, and how will you know you are keeping it?",
+   "ru_reflect": "In maqaamaat mein se aap pehle kis par kaam karenge, aur kaise maloom hoga ke aap us par qaayam hain?"
+  },
+  {
+   "id": "f8",
+   "title": "Chilla and i'tikaf",
+   "ru_title": "Chilla aur i‘tikaf",
+   "article": "chilla-and-itikaf",
+   "video": {
+    "v": "S_mq5m_H6UE",
+    "t": 0,
+    "title": "Chilla-kashi: Forty Days with Allah",
+    "ru_title": "Chilla-kashi: chaalees din Allah ke saath"
+   },
+   "questions": [
+    {
+     "q": "What is a chilla, as Hazrat explains it?",
+     "ru_q": "Hazrat ke mutabiq chilla kya hai?",
+     "options": [
+      "Sitting for forty days, so the worship becomes a routine",
+      "A forty day fast without water",
+      "A journey of forty stages"
+     ],
+     "ru_options": [
+      "Chaalees din baithna, taake ibadat ma‘mool ban jaaye",
+      "Chaalees din bina paani ke roza",
+      "Chaalees manzilon ka safar"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Hazrat says a chilla is really what?",
+     "ru_q": "Hazrat farmate hain ke chilla dar-asl kya hai?",
+     "options": [
+      "I‘tikaf",
+      "Hajj",
+      "Qawwali"
+     ],
+     "ru_options": [
+      "I‘tikaf",
+      "Hajj",
+      "Qawwali"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In i‘tikaf, what happens to the thought, and what does Hazrat call it?",
+     "ru_q": "I‘tikaf mein khayal ka kya hota hai, aur Hazrat us ko kya kehte hain?",
+     "options": [
+      "It becomes fixed on one point; complete attention is the soul of worship",
+      "It wanders freely",
+      "It stops entirely"
+     ],
+     "ru_options": [
+      "Woh ek nuqte par jam jaata hai; mukammal tawajjuh ibadat ki rooh hai",
+      "Woh aazadi se bhatakta hai",
+      "Woh bilkul ruk jaata hai"
+     ],
+     "answer": 0
+    }
+   ],
+   "reflect": "Could you make the intention of i‘tikaf for an hour the next time you go to the masjid?",
+   "ru_reflect": "Agli baar masjid jaate waqt kya aap ek ghante ke i‘tikaf ki niyyat kar sakte hain?"
+  },
+  {
+   "id": "f9",
+   "title": "Where du'as are accepted",
+   "ru_title": "Du‘aein kahan qubool hoti hain",
+   "article": "where-duas-are-accepted",
+   "video": {
+    "v": "X-Na_rwZx7g",
+    "t": 0,
+    "title": "Where Du'as Are Accepted",
+    "ru_title": "Du‘aein kahan qubool hoti hain"
+   },
+   "questions": [
+    {
+     "q": "What does ‘Ad-du‘a mukhkh al-‘ibadah’ mean?",
+     "ru_q": "‘Ad-du‘a mukhkh al-‘ibadah’ ka kya matlab hai?",
+     "options": [
+      "Du‘a is the core of worship",
+      "Du‘a is optional",
+      "Du‘a is only for the needy"
+     ],
+     "ru_options": [
+      "Du‘a ibadat ka magz hai",
+      "Du‘a ikhtiyari hai",
+      "Du‘a sirf muhtaaj ke liye hai"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Hazrat Zakariya (A.S.) make the du‘a for a child?",
+     "ru_q": "Hazrat Zakariya (A.S.) ne aulaad ki du‘a kahan maangi?",
+     "options": [
+      "Beside Bibi Maryam’s room",
+      "On a mountain",
+      "While travelling"
+     ],
+     "ru_options": [
+      "Bibi Maryam ke hujre ke paas",
+      "Pahaad par",
+      "Safar ke dauran"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What lesson does Hazrat draw from this?",
+     "ru_q": "Hazrat is se kya sabaq lete hain?",
+     "options": [
+      "The court of the awliya of Allah is where Allah accepts du‘as",
+      "Du‘a works only in Ramadan",
+      "Only prophets’ du‘as are heard"
+     ],
+     "ru_options": [
+      "Awliya Allah ka darbar wo jagah hai jahan Allah du‘aein qubool karta hai",
+      "Du‘a sirf Ramzan mein qubool hoti hai",
+      "Sirf anbiya ki du‘a sunee jaati hai"
+     ],
+     "answer": 0
+    }
+   ],
+   "reflect": "What is the du‘a you keep forgetting to make? Write it here.",
+   "ru_reflect": "Woh kaun si du‘a hai jo aap maangna bhool jaate hain? Yahan likhiye."
+  },
+  {
+   "id": "f10",
+   "title": "Zikr in the dars",
+   "ru_title": "Dars mein zikr",
+   "article": "zikr-practices",
+   "video": {
+    "v": "z_nWdGStQpE",
+    "t": 0,
+    "title": "Ya 'Aleemu, Ya Khabeeru",
+    "ru_title": "Ya ‘Aleemu, Ya Khabeeru"
+   },
+   "questions": [
+    {
+     "q": "Why does Hazrat recall the verse that commands a deed before doing it?",
+     "ru_q": "Hazrat kisi amal se pehle us ka hukm wali aayat kyun yaad karte hain?",
+     "options": [
+      "So the deed enters Qurb-e-Faraiz, nearness through the obligatory",
+      "To make it longer",
+      "To make it easier"
+     ],
+     "ru_options": [
+      "Taake amal Qurb-e-Faraiz mein shaamil ho jaaye",
+      "Taake woh lamba ho jaaye",
+      "Taake woh aasaan ho jaaye"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In the pact of yaad-faramosh, one would call out ‘Allah!’. What did the one whose heart was present answer?",
+     "ru_q": "Yaad-faramosh ke ahd mein koi ‘Allah!’ pukaarta. Jis ka dil haazir hota woh kya jawab deta?",
+     "options": [
+      "Alhamdulillah",
+      "Astaghfirullah",
+      "Nothing"
+     ],
+     "ru_options": [
+      "Alhamdulillah",
+      "Astaghfirullah",
+      "Kuch nahin"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Hazrat says: ‘Your work is only to recite.’ What is the rest?",
+     "ru_q": "Hazrat farmate hain: ‘Aap ka kaam sirf parhna hai.’ Baaqi kya hai?",
+     "options": [
+      "To give it effect and complete it is the work of Allah",
+      "The shaykh completes it",
+      "Nothing more is needed"
+     ],
+     "ru_options": [
+      "Us ko asar dena aur mukammal karna Allah ka kaam hai",
+      "Shaykh us ko mukammal karta hai",
+      "Aur kuch darkaar nahin"
+     ],
+     "answer": 0
+    }
+   ],
+   "reflect": "Which remembrance can you keep steady this week, with your shaykh’s permission?",
+   "ru_reflect": "Is hafte aap kaun sa zikr apne shaykh ki ijaazat se pabandi se kar sakte hain?"
+  },
+  {
+   "id": "f11",
+   "title": "Driving away stray thoughts (daf'-e-khatrat)",
+   "ru_title": "Khatraat ka daf‘ karna",
+   "article": "daf-e-khatrat",
+   "video": {
+    "v": "-cGkzw6kzkg",
+    "t": 0,
+    "title": "Stand Up and the Thought Leaves",
+    "ru_title": "Khade ho jaaiye, khayal chala jaata hai"
+   },
+   "questions": [
+    {
+     "q": "What is the difference between a khatra and an ‘azm?",
+     "ru_q": "Khatra aur ‘azm mein kya farq hai?",
+     "options": [
+      "A khatra comes and goes and is forgiven; a resolve is not",
+      "They are the same",
+      "A khatra is always sinful"
+     ],
+     "ru_options": [
+      "Khatra aata aur chala jaata hai aur mu‘aaf hai; ‘azm mu‘aaf nahin",
+      "Dono ek hain",
+      "Khatra hamesha gunah hai"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does ‘nazar bar qadam’ mean?",
+     "ru_q": "‘Nazar bar qadam’ ka kya matlab hai?",
+     "options": [
+      "Keep your gaze on your steps, lowered",
+      "Look at the sky",
+      "Close the eyes always"
+     ],
+     "ru_options": [
+      "Nigaah apne qadmon par, jhuki hui rakhein",
+      "Aasman ki taraf dekhein",
+      "Hamesha aankhein band rakhein"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Hazrat say about the awliya and khatrat?",
+     "ru_q": "Awliya aur khatraat ke baare mein Hazrat kya farmate hain?",
+     "options": [
+      "Even they are troubled by khatrat and come into Allah’s refuge",
+      "They never get khatrat",
+      "They ignore them"
+     ],
+     "ru_options": [
+      "Unhein bhi khatraat sataate hain aur woh bhi Allah ki panaah mein aate hain",
+      "Unhein kabhi khatraat nahin aate",
+      "Woh un ko nazarandaaz karte hain"
+     ],
+     "answer": 0
+    }
+   ],
+   "reflect": "When a stray thought comes, which of these will you try first?",
+   "ru_reflect": "Jab koi fuzool khayal aaye, to aap in mein se pehle kaun sa tareeqa aazmaayenge?"
+  },
+  {
+   "id": "f12",
+   "title": "Tasawwur-e-shaykh: its purpose",
+   "ru_title": "Tasawwur-e-shaykh: us ka maqsad",
+   "article": "tasawwur-e-shaykh",
+   "video": {
+    "v": "sJpeZZJwrFI",
+    "t": 0,
+    "title": "The Purpose of Tasawwur-e-Shaykh",
+    "ru_title": "Tasawwur-e-Shaykh ka maqsad"
+   },
+   "questions": [
+    {
+     "q": "What does Hazrat say is the purpose of tasawwur-e-shaykh?",
+     "ru_q": "Hazrat ke mutabiq tasawwur-e-shaykh ka maqsad kya hai?",
+     "options": [
+      "That the thought becomes fixed on one point",
+      "That the murid sees the future",
+      "That the murid replaces his shaykh"
+     ],
+     "ru_options": [
+      "Ke khayal ek nuqte par jam jaaye",
+      "Ke murid mustaqbil dekhe",
+      "Ke murid apne shaykh ki jagah le"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The book describes a light. Along which way does it come?",
+     "ru_q": "Kitab ek noor ka zikr karti hai. Woh kis raaste se aata hai?",
+     "options": [
+      "From Allah to the heart of the Prophet ص, then the shaykh’s heart, then your own",
+      "From the shaykh to Allah",
+      "From the murid outwards"
+     ],
+     "ru_options": [
+      "Allah se Nabi ص ke qalb tak, phir shaykh ke qalb tak, phir aap ke qalb tak",
+      "Shaykh se Allah ki taraf",
+      "Murid se baahar ki taraf"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What caution does Hazrat give about kashf?",
+     "ru_q": "Kashf ke baare mein Hazrat kya ehtiyaat batate hain?",
+     "options": [
+      "Present it to the Qur’an and Hadith; if it agrees act on it, if not leave it",
+      "Trust it completely",
+      "Tell everyone about it"
+     ],
+     "ru_options": [
+      "Us ko Qur’an aur Hadith par pesh karein; muwafiq ho to amal karein, warna chhod dein",
+      "Us par poora bharosa karein",
+      "Sab ko bata dein"
+     ],
+     "answer": 0
+    }
+   ],
+   "reflect": "Hazrat calls these bab-e-futuh, not imagination. What does that ask of you?",
+   "ru_reflect": "Hazrat in ko bab-e-futuh kehte hain, mehz khayal nahin. Yeh aap se kya chahta hai?"
   }
  ],
  "guide": "These practices are effective only under the guidance of a Shaykh. Learn and do them with your Shaykh's permission and supervision.",
