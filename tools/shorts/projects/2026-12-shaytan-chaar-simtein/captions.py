@@ -28,4 +28,11 @@ CAPTIONS = [
     (63.89, 67.47, "Ibn Abbas R.A. farmate hain: kyunki *rehmat oopar se utarti hai*."),
     (67.96, 71.83, "Chaar taraf se woh aa sakta hai. *Oopar ka darwaza* uske haath mein nahin."),
     (72.26, 76.40, "Isi liye *Allah ki panaah* maangi jaati hai."),
+    # --- Hazrat Azam Pasha R.A. English captions, as in his own Shorts, so the change of voice is plain.
+    #     Unchanged from the reviewed part-7 sets. T5: recording t - 116.00. T4: recording t - 699.61.
+    (77.00,  93.90, "Hazrat Azam Pasha R.A.:\nUseless thoughts are coming: what should we do? \u201cO Master, we are waiting for Your *grace*. Take away these useless thoughts, and give us *good thoughts*.\u201d"),
+    (95.70, 111.10, "\u201cAt the time of khatrat, whatever useless thought comes at the wrong time, ask for that same thought in its *positive* form.\u201d"),
+    (113.10, 115.70, "And pray to be saved from *bad thoughts*."),
+    (117.49, 135.09, "\u201c*Number 1*: when khatrat come in great numbers, *change your state*.\u201d If you are sitting, stand up; if standing, walk; or sit down."),
+    (135.69, 150.29, "\u201cThe root principle here is *movement*.\u201d As soon as we move, the khatrat are driven away."),
 ]

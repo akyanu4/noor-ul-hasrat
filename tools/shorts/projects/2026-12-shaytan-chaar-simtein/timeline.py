@@ -14,5 +14,18 @@ SHORTS = {
         ("voice", 43.18, 49.70, "clip:daayein"),   # 3. from the right - confusion inside religion
         ("voice", 49.70, 54.63, "clip:baayein"),   # 4. from the left - plain sin
         ("voice", 54.63, 76.52, "clip:four"),      # Ibn Kathir; not from above - light from above
+        # --- the voice changes here: Hazrat Azam Pasha R.A., two teachings on khatrat, in the order that
+        #     follows the narration's close ("Allah ki panaah"): first the dua, then the practical method.
+        #     NAF007 192.97-232.85 and 816.91-849.91, each level-matched to the narration; artwork reused
+        #     from the published Shorts "Ask Allah for Good Thoughts" and "Stand Up and the Thought Leaves".
+        ("pause", 2.6, "calm", ("stars", "\u062d\u0636\u0631\u062a \u0627\u0639\u0638\u0645 \u067e\u0627\u0634\u0627")),
+        ("voice",  76.97,  89.20, "clip:N7S1-05"),
+        ("voice",  89.20,  95.40, "clip:N7S1-06"),
+        ("voice",  95.40, 112.60, "clip:N7S1-07"),
+        ("voice", 112.60, 116.85, "clip:N7S1-08"),
+        ("pause", 1.2, "calm", ("stars", "")),
+        ("voice", 117.30, 122.99, "clip:N7S3-02"),
+        ("voice", 122.99, 135.39, "clip:N7S3-03"),
+        ("voice", 135.39, 150.30, "clip:N7S3-04"),
         ("endcard", 5.5)]),
 }
