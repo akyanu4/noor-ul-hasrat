@@ -1,23 +1,54 @@
 {
-  "title": "Nizam-ul-Amal-e-Fuqara \u2014 Part 11 (Tawajjuh)",
+  "title": "Nizam-ul-Amal-e-Fuqara — Part 11 (Tawajjuh)",
   "source": "Hazrat Azam Pasha R.A., Nizam-ul-Amal-e-Fuqara part 11. Windows: 275.10-297.17, 340.39-400.65, 2598.95-2645.79, 2795.15-2864.97.",
   "audio": "audio/NAF011.mp3",
   "music": "music/nasheed.mp3",
   "endcard_line": "Subscribe for more dars",
   "credits": [
-    ["Nizam-ul-Amal-e-Fuqara, part 11", 38],
-    ["in the voice of Hazrat Azam Pasha R.A.", 32],
-    ["With thanks to Nayeem Pasha", 38],
-    ["grandson of Hazrat Azam Pasha R.A., for his support and ijazah", 32],
-    ["and to Alhaj Rasheed Khan (Ayub)", 38],
-    ["for preserving and sharing the dars recordings", 32],
-    ["Captions and edit by Amjad Khan", 38],
-    ["Silsila Qadri \u00b7 Chishti \u00b7 Naqshbandi", 34]
+    [
+      "Nizam-ul-Amal-e-Fuqara, part 11",
+      38
+    ],
+    [
+      "in the voice of Hazrat Azam Pasha R.A.",
+      32
+    ],
+    [
+      "With thanks to Nayeem Pasha",
+      38
+    ],
+    [
+      "grandson of Hazrat Azam Pasha R.A., for his support and ijazah",
+      32
+    ],
+    [
+      "and to Alhaj Rasheed Khan (Ayub)",
+      38
+    ],
+    [
+      "for preserving and sharing the dars recordings",
+      32
+    ],
+    [
+      "Captions and edit by Amjad Khan",
+      38
+    ],
+    [
+      "Silsila Qadri · Chishti · Naqshbandi",
+      34
+    ]
   ],
   "producer": "Produced by GiraffeTech",
   "watermark": [
-    "YouTube  @iqra-letslearn7278  \u00b7  SUBSCRIBE",
-    "Noor-ul-Hasrat app  \u00b7  noor-ul-hasrat.vercel.app"
+    "YouTube  @iqra-letslearn7278  ·  SUBSCRIBE",
+    "Noor-ul-Hasrat app  ·  noor-ul-hasrat.vercel.app"
   ],
-  "youtube": { "published": {} }
+  "youtube": {
+    "published": {
+      "Seene_Se_Lagaya": "X0Ph9GVI4pE",
+      "Rumaal_Aur_Tawajjuh": "EIlD3IX_TZ0",
+      "Dil_Se_Nikalti_Shuaa": "robwdx9Zl-o",
+      "Qalb_Muntaqil": "BTyfRhdPLcE"
+    }
+  }
 }
