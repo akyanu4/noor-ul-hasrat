@@ -11,7 +11,44 @@ Depiction rules applied here:
 Windows snapped to silence with the relative-envelope method (floor=p15, speech=p75, thr=floor+0.22*span).
 Times are positions in audio/NAF011.mp3; the renderer adds the pause offsets itself.
 """
-FULL = []
+# FULL: the whole dars, 0:00-56:46. The last 4m45s (56:46-END) is left off: TurboScribe returned only
+# "ha ha ha" for it, so there is no transcript to caption and we do not guess. Re-cut for a retry as
+# source/NAF011_tail_from_56m20s.mp3 - when that comes back, extend the last segment to 3689.0 and add its captions.
+# Segments are contiguous (no audio is dropped) and each scene is chosen for what Hazrat is saying in that stretch.
+# No figure is drawn anywhere: light, calligraphy, architecture and the cloth only.
+FULL = [
+    ("title", 7.0),
+    ("voice",    0.0,  175.0, "book"),          # the kitab, page 29: Tawajjuh; the permission to read
+    ("voice",  175.0,  300.0, "grace"),         # Abdullah bin Abbas R.A. - the Prophet's du'a (never depicted)
+    ("voice",  300.0,  402.0, "clip:rumaal"),   # Abu Huraira R.A.: lay down your handkerchief
+    ("voice",  402.0,  500.0, "soul"),          # the servants of Allah, unseen by the shaytan
+    ("voice",  500.0,  582.0, "glory"),         # Abdullah - the servant of Allah; quwwat-e-khayali
+    ("voice",  582.0,  672.0, "glory"),         # Hazrat Baad-Pa: feet upon the air
+    ("voice",  672.0,  790.0, "heart"),         # the strength of thought; the beloved held in khayal
+    ("voice",  790.0,  870.0, "straight_path"), # Bismillah set down there; the third step
+    ("voice",  870.0,  966.0, "glory"),         # the form of love, the form of anger; strange and rare matters
+    ("voice",  966.0, 1131.0, "masjid"),        # (uncaptioned: private names, then a dropped stretch)
+    ("voice", 1131.0, 1182.0, "enemy"),         # the king who tried to stop the train
+    ("voice", 1182.0, 1301.0, "dua"),           # Musa Pasha; the flower in the bowl of water
+    ("voice", 1301.0, 1417.0, "book"),          # tawajjuh and quwwat-e-iradi; the elders and the hypnotists
+    ("voice", 1417.0, 1582.0, "misal"),         # the aalam-e-misaal, the maamool, the rooh
+    ("voice", 1582.0, 1678.5, "tasawwur"),      # Pirani Maa said no, and they left it
+    ("voice", 1678.5, 1774.0, "enemy"),         # no effect upon a strong and firm will
+    ("voice", 1774.0, 1845.0, "soul"),          # whose strength is it? It rose out of his own nafs
+    ("voice", 1845.0, 1945.0, "arsh"),          # "Mili hai arsh ki zanjeer se, zanjeer-e-maikhana"
+    ("voice", 1945.0, 2014.0, "tasawwur"),      # Yusuf Pahlwan; the matter carried upward
+    ("voice", 2014.0, 2225.0, "night_vigil"),  # how the hypnotists work: the lowered light, the suggestion
+    ("voice", 2225.0, 2297.0, "enemy"),         # the elder's will was stronger; the train went on
+    ("voice", 2297.0, 2365.0, "grace"),         # their purpose is not money: all their labour is lillah
+    ("voice", 2365.0, 2496.0, "glory"),         # the brazier and the torch; tamawwuj; the pebble and the stone
+    ("voice", 2496.0, 2599.0, "tasawwur"),      # fana fi'sh-shaykh; accept the teaching with the whole heart
+    ("voice", 2599.0, 2685.0, "grace"),         # Hazrat Umar R.A. pressed to the chest (never depicted)
+    ("voice", 2685.0, 2795.0, "clip:rumaal"),   # Abu Huraira's memory; "the angels would greet you"
+    ("voice", 2795.0, 2870.0, "tasawwur"),      # the ray from Hazrat's heart, at Gulbarga
+    ("voice", 2870.0, 2996.0, "enemy"),         # bad company; the shaytan throws his rope
+    ("voice", 2996.0, 3256.0, "masjid"),        # Warangal; Hazrat saw it at once
+    ("voice", 3256.0, 3406.0, "heart"),         # the murshid is the spring of khair; the single black dot
+    ("outro", 8.0)]
 
 BRIDGE = ("pause", 1.2, "calm", ("stars", "\u062d\u0636\u0631\u062a \u0627\u0639\u0638\u0645 \u067e\u0627\u0634\u0627"))
 
