@@ -530,7 +530,17 @@
     { title: 'Nizam-ul-Amal-e-Fuqra, Part 4', match: 'nizam.*part\\s*4',
       shorts: ['mwPT8CFRfR0', 'Imuwo7g6UzE', '7CIgqlzMN1E', 'B-NjNa3UUJ4'] },
     { title: 'Nizam-ul-Amal-e-Fuqra, Part 5', match: 'nizam.*part\\s*5(?!\\d)',
-      shorts: ['2d5ftauWkDA', 'n3hqCY_qQDU', 'YTraBXBHWE8', '-7d-8RiAYBw', 'XshLZYH8bjU', '_8XkXO8H2fs', 'yK3ySBXBBdk'] }
+      shorts: ['2d5ftauWkDA', 'n3hqCY_qQDU', 'YTraBXBHWE8', '-7d-8RiAYBw', 'XshLZYH8bjU', '_8XkXO8H2fs', 'yK3ySBXBBdk'] },
+    // Part 10 reads in two halves: the Prophet (s.a.w.) as the veil through which Allah's light is seen, then Imam Hussain R.A.
+    { title: 'Nizam-ul-Amal-e-Fuqra, Part 10', match: 'nizam.*part\\s*10',
+      shorts: ['BSAJCapGEWU', 'us8riFBdmKk', '4x3VgATfnvM', 'VUSjJXA3yMY', 'o1_KRunuZIw', 'P8DTSDFkUCs'] },
+    { title: 'Nizam-ul-Amal-e-Fuqra, Part 11', match: 'nizam.*part\\s*11',
+      shorts: ['BTyfRhdPLcE', 'EIlD3IX_TZ0', 'X0Ph9GVI4pE', 'robwdx9Zl-o'] },
+    // Not a dars part: three Shorts built from Al-A'raf with their own narration, in the order the story runs -
+    // the refusal to prostrate, the vow to come from four sides, and the undoing of "I". There is no full dars
+    // behind these, so `match` is deliberately one that nothing can match.
+    { title: 'Takabbur and the Weight of “I”', match: '(?!)', ic: '🔥', sub: 'The first sin, the four directions, and fana',
+      shorts: ['IRiJEQjy3pg', 'jDbs3ZzBGU0', 'TXQlZ_PfW-w'] }
   ]);
   FULLDARS.forEach(function (f) { (f.shorts || []).slice().forEach(function (id) { if (WATERMARKED[id]) f.shorts.push(WATERMARKED[id]); }); });
   function fullFor(id) { return FULLDARS.filter(function (f) { return (f.shorts || []).indexOf(id) >= 0; })[0] || null; }
@@ -552,6 +562,8 @@
     { name: 'baiat', label: 'Bai’at', re: /bai['’]?at|bay['’]?ah|\bpir\b|murids?\b|murshid|trusted guide|wali recognises|بیعت/i,
       ids: ['g8-0WIXYjcM', 'r3x7LQru71I', '7wB9EQldsew', 'E7xb4BR6IPQ', 'kziC4lPGmgU', 'Rno3f3mGjyg', 'jRK1SIkPkV0', '3githsE0o6Y', 'ENBkebr3nJI', 'RFLGxcbYBCM', 'cbWGnUMd530', '77ZE201Hbjw', 'Fq8X-k08A5Y', '0yhKLLlv5ww', 'U2KoTd5rDSI'] },
     { name: 'nazar', label: 'Nazar (gaze)', re: /\bgaze\b|eyes are hunters|nazar|نظر/i, ids: ['oLbjVJ22CrU', '-Icei0dP5ag'] },
+    { name: 'tawajjuh', label: 'Tawajjuh', re: /tawajjuh|tasarruf|handkerchief|heart is transmitted|توجہ/i,
+      ids: ['BTyfRhdPLcE', 'EIlD3IX_TZ0', 'X0Ph9GVI4pE', 'robwdx9Zl-o', '4x3VgATfnvM'] },
     { name: 'taqwa', label: 'Taqwa', re: /taqwa|eat less|sleep less|speak less|tawakkul|تقوی/i, ids: ['oWZt1YfJ3io', 'le1EA7cNRAA', 'EIcNQnQ_TkQ', 'KCmXwBTioD4', 'B-NjNa3UUJ4', 'SHyAucT3ojs', 'Vz_I-E521r8', 'iYb70KSdYD4', 'ta6pdvvmJBQ'] },
     { name: 'tawheed', label: 'Tawheed', re: /tawh?eed|tauh?eed|توحید/i, ids: ['iZVgwvJvp1Y', 'EzydokzUOyg', 'Rk6u-LffRrg', '2yjNqJo659g', 'g8-0WIXYjcM'] },
     { name: 'love', label: 'Love', re: /\blove\b|\bishq|mahabb|عشق|محبت/i, ids: ['EQbitUdOKqQ', 'cl0bggXGqRk', 'eNHL-OsPxgQ', 'EzydokzUOyg'] }
